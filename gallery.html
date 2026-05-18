@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - UpGrowth</title>
+    <meta name="description" content="Photo gallery showcasing UpGrowth's irrigation projects, installations, and engineering works across Sudan.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container">
+            <span>&#9742; +249 12 145 343 | &#9993; sales@upgrowthco.com</span>
+            <span>Sudan - Khartoum - Saffa Tower</span>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="UpGrowth Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+                <div class="logo-text" style="display:none">
+                    <h1>UpGrowth</h1>
+                    <span>Engineering Services &amp; Investment</span>
+                </div>
+                <div class="logo-text">
+                    <h1>UpGrowth</h1>
+                    <span>Engineering Services &amp; Investment</span>
+                </div>
+            </a>
+            <button class="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="products.html">Products</a>
+                <a href="services.html">Services</a>
+                <a href="projects.html">Projects</a>
+                <a href="gallery.html" class="active">Gallery</a>
+                <a href="partners.html">Partners</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Gallery</h1>
+            <p>Our projects, installations, and team in action</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <p class="gallery-intro fade-in">Browse through our gallery to see the irrigation systems, installations, and engineering projects we have delivered across Sudan.</p>
+
+            <div class="gallery-category fade-in">
+                <h3>&#127806; Irrigation Systems</h3>
+                <p>Center pivot systems and irrigation installations</p>
+                <div class="gallery-grid">
+                    <div class="gallery-item" onclick="openLightbox(this)">
+                        <img src="images/59.jpg" alt="Irrigation System Installation" onerror="this.parentElement.style.display='none'">
+                        <div class="overlay">Irrigation System Installation</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-category fade-in">
+                <h3>&#128668; Project Installations</h3>
+                <p>Field installations and ongoing project work</p>
+                <div class="gallery-grid">
+                    <div class="gallery-item" onclick="openLightbox(this)">
+                        <img src="images/WhatsApp Image 2022-04-05 at 2.21.40 PM (1).jpeg" alt="Project Installation 1" onerror="this.parentElement.style.display='none'">
+                        <div class="overlay">Project Installation 1</div>
+                    </div>
+                    <div class="gallery-item" onclick="openLightbox(this)">
+                        <img src="images/WhatsApp Image 2022-04-05 at 2.21.42 PM (2).jpeg" alt="Project Installation 2" onerror="this.parentElement.style.display='none'">
+                        <div class="overlay">Project Installation 2</div>
+                    </div>
+                    <div class="gallery-item" onclick="openLightbox(this)">
+                        <img src="images/WhatsApp Image 2022-04-05 at 2.22.27 PM.jpeg" alt="Project Installation 3" onerror="this.parentElement.style.display='none'">
+                        <div class="overlay">Project Installation 3</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <span class="close">&times;</span>
+        <img id="lightbox-img" src="" alt="">
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div>
+                <h3>UpGrowth</h3>
+                <p>Up Growth for Engineering Services &amp; Investment Co. Ltd. is a leading Sudanese company specializing in irrigation systems, agricultural equipment, and engineering solutions since 2010.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="products.html">Products</a>
+                <a href="services.html">Services</a>
+                <a href="projects.html">Projects</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="partners.html">Partners</a>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>Khartoum, Sudan<br>CR 37850</p>
+                <p>Saffa Tower, Office 21, Floor 5</p>
+                <p>Tel: +249 12 145 343</p>
+                <p>Fax: +249 18 327 3699</p>
+                <p>Mobile: 0123302303 / 305</p>
+                <p>Email: sales@upgrowthco.com</p>
+            </div>
+            <div>
+                <h3>Partners</h3>
+                <a href="partners.html">Alkhorayef Industries</a>
+                <a href="partners.html">Nelson Irrigation</a>
+                <a href="partners.html">SPC - Saudi Parts Centre</a>
+            </div>
+        </div>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Up Growth for Engineering Services &amp; Investment Co. Ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        function openLightbox(el) {
+            const img = el.querySelector('img');
+            if (!img || !img.src) return;
+            document.getElementById('lightbox-img').src = img.src;
+            document.getElementById('lightbox').classList.add('active');
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('active');
+        }
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') closeLightbox();
+        });
+    </script>
+</body>
+</html>
